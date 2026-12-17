@@ -42,7 +42,7 @@ Previously, I received my B.S. in Statistics from UC Davis (minors in Computer S
 
 ## Packages
 
-<i class="bi bi-box-seam"></i> [**mossyforest**](https://timothyzshen.github.io/mossyforest/) — network-aware stability selection with random forests for correlated, high-dimensional data. (Methods Paper in progress)
+<i class="bi bi-box-seam"></i> [**mossyforest**](https://timothyzshen.github.io/mossyforest/) (now on [CRAN](https://CRAN.R-project.org/package=mossyforest)) — network-aware stability selection with random forests for correlated, high-dimensional data. (Methods Paper in progress)
 
 <i class="bi bi-box-seam"></i> [**mossyforest-py**](https://timothyzshen.github.io/mossyforest-py/) — the Python version of mossyforest.
 <!-- PLACEHOLDER: swap icon for a hex sticker logo (images/mossyforest.png) if you have one -->

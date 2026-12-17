@@ -6,17 +6,19 @@ title: "Software"
 
 *Network Aware Stability Selection with Random Forests*
 
-An R package (submitted to CRAN) for interpretable, network-aware, tree-based feature selection on highly correlated, high-dimensional data, using SHAP values and Recursive Feature Elimination. 
+An R package, [available on CRAN](https://CRAN.R-project.org/package=mossyforest), for interpretable, network-aware, tree-based feature selection on highly correlated, high-dimensional data, using SHAP values and Recursive Feature Elimination. 
 
-- Timothy Shen and Christina Ramirez. R package version 0.1.0 (2026).
-- [GitHub](https://github.com/timothyzshen/mossyforest)
+- Timothy Shen and Christina Ramirez. R package version 0.1.0 (2026). <!-- PLACEHOLDER: confirm CRAN version -->
+- [CRAN](https://CRAN.R-project.org/package=mossyforest) · [GitHub](https://github.com/timothyzshen/mossyforest) · [Documentation](https://timothyzshen.github.io/mossyforest/)
 
 ```r
+# Install from CRAN
+install.packages("mossyforest")
+
+# Or the development version from GitHub
 # install.packages("devtools")
 devtools::install_github("timothyzshen/mossyforest")
 ```
-
-- [Documentation](https://timothyzshen.github.io/mossyforest/)
 
 ## mossyforest-py
 

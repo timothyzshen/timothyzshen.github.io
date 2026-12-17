@@ -181,7 +181,7 @@ University of California, Los Angeles</p>
 </section>
 <section id="packages" class="level2">
 <h2 class="anchored" data-anchor-id="packages">Packages</h2>
-<p><i class="bi bi-box-seam"></i> <a href="https://timothyzshen.github.io/mossyforest/"><strong>mossyforest</strong></a> — network-aware stability selection with random forests for correlated, high-dimensional data. (Methods Paper in progress)</p>
+<p><i class="bi bi-box-seam"></i> <a href="https://timothyzshen.github.io/mossyforest/"><strong>mossyforest</strong></a> (now on <a href="https://CRAN.R-project.org/package=mossyforest">CRAN</a>) — network-aware stability selection with random forests for correlated, high-dimensional data. (Methods Paper in progress)</p>
 <p><i class="bi bi-box-seam"></i> <a href="https://timothyzshen.github.io/mossyforest-py/"><strong>mossyforest-py</strong></a> — the Python version of mossyforest. <!-- PLACEHOLDER: swap icon for a hex sticker logo (images/mossyforest.png) if you have one --></p>
 </section>
 <section id="research-interests" class="level2">
@@ -282,7 +282,7 @@ University of California, Los Angeles</p>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/timothyzshen\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

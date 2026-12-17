@@ -190,16 +190,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="mossyforest" class="level2">
 <h2 class="anchored" data-anchor-id="mossyforest">mossyforest</h2>
 <p><em>Network Aware Stability Selection with Random Forests</em></p>
-<p>An R package (submitted to CRAN) for interpretable, network-aware, tree-based feature selection on highly correlated, high-dimensional data, using SHAP values and Recursive Feature Elimination.</p>
+<p>An R package, <a href="https://CRAN.R-project.org/package=mossyforest">available on CRAN</a>, for interpretable, network-aware, tree-based feature selection on highly correlated, high-dimensional data, using SHAP values and Recursive Feature Elimination.</p>
 <ul>
-<li>Timothy Shen and Christina Ramirez. R package version 0.1.0 (2026).</li>
-<li><a href="https://github.com/timothyzshen/mossyforest">GitHub</a></li>
+<li>Timothy Shen and Christina Ramirez. R package version 0.1.0 (2026). <!-- PLACEHOLDER: confirm CRAN version --></li>
+<li><a href="https://CRAN.R-project.org/package=mossyforest">CRAN</a> · <a href="https://github.com/timothyzshen/mossyforest">GitHub</a> · <a href="https://timothyzshen.github.io/mossyforest/">Documentation</a></li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># install.packages("devtools")</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">install_github</span>(<span class="st">"timothyzshen/mossyforest"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ul>
-<li><a href="https://timothyzshen.github.io/mossyforest/">Documentation</a></li>
-</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Install from CRAN</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"mossyforest"</span>)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Or the development version from GitHub</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># install.packages("devtools")</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">install_github</span>(<span class="st">"timothyzshen/mossyforest"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="mossyforest-py" class="level2">
 <h2 class="anchored" data-anchor-id="mossyforest-py">mossyforest-py</h2>
@@ -304,7 +305,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/timothyzshen\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
